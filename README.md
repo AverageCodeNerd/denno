@@ -5,6 +5,8 @@ A rough, noisy late-90s Japanese PC-magazine desktop: a rice for
 what the 90s Japanese press called the computer, and Akihabara was 電脳街.
 This rice is one of those magazines' spreads, running live.
 
+![Dennō on the main screen: two-plate clock, spec sheet, cassette deck with spectrum analyser, mixer and contents page over a Tokyo side street at night](docs/screenshot.webp)
+
 > **Built for Ryoku.** Dennō is a rice for
 > [Ryoku](https://github.com/Ryoku-dev/ryoku), the desktop made by
 > [Ryoku-dev](https://github.com/Ryoku-dev) and
@@ -95,7 +97,8 @@ file byte-identical to the backup.
 - **Desktop:** [Ryoku](https://github.com/Ryoku-dev/ryoku) by Ryoku-dev (GPL-3.0).
   Ryoku is not included here; Dennō needs a Ryoku install.
 - **Wallpapers:** photos from Wallhaven, not included and not covered by the
-  MIT licence. Download them yourself, for personal use.
+  MIT licence. Download them yourself, for personal use. The screenshot shows
+  the main plate only as a preview of the rice.
 - **Fonts:** IBM Plex and Noto CJK (both OFL), installed from your
   distribution, not bundled.
 
