@@ -1,0 +1,76 @@
+{
+  "id": "denno-spec",
+  "name": "Dennō Spec Sheet",
+  "version": "1.0.0",
+  "author": "Eddie (AverageCodeNerd) <102859444+AverageCodeNerd@users.noreply.github.com>",
+  "description": "A dense spec sheet of the machine, read straight from /proc and /sys: CPU load per core, frequency and temperature; GPU load, VRAM, temperature, power and fan; memory and swap; disk; network rates as a dot-matrix log; uptime and load.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "desktopWidget"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml"
+  },
+  "files": [
+    "assets/preview-widget.png"
+  ],
+  "capabilities": {
+    "densities": [
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "desktopWidget",
+    "label": "Dennō Spec Sheet",
+    "icon": "memory",
+    "desktopWidget": {
+      "bg": "none",
+      "x": 52,
+      "y": 372,
+      "scale": 1,
+      "locked": false
+    }
+  },
+  "dependencies": {
+    "commands": [
+      "df"
+    ]
+  },
+  "metadata": {
+    "settings": [
+      {
+        "key": "interval",
+        "type": "int",
+        "label": "Refresh (seconds)",
+        "group": "Dennō",
+        "default": 2,
+        "min": 1,
+        "max": 30
+      },
+      {
+        "key": "gpuName",
+        "type": "text",
+        "label": "GPU label",
+        "group": "Dennō",
+        "default": "RADEON RX 9070"
+      },
+      {
+        "key": "showCores",
+        "type": "toggle",
+        "label": "Show per-core load",
+        "group": "Dennō",
+        "default": true
+      },
+      {
+        "key": "showDisk",
+        "type": "toggle",
+        "label": "Show disk usage",
+        "group": "Dennō",
+        "default": true
+      }
+    ]
+  },
+  "repository": "https://github.com/AverageCodeNerd/denno"
+}

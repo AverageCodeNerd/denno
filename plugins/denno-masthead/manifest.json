@@ -1,0 +1,58 @@
+{
+  "id": "denno-masthead",
+  "name": "Dennō Masthead",
+  "version": "1.0.0",
+  "author": "Eddie (AverageCodeNerd) <102859444+AverageCodeNerd@users.noreply.github.com>",
+  "description": "The magazine nameplate: a huge two-plate clock, the date, the weekday as a ghosted kanji, the issue line (VOL = year, No. = day of the year) and a strip of calendar facts with a barcode of today's date.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "desktopWidget"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml"
+  },
+  "files": [
+    "assets/preview-widget.png"
+  ],
+  "capabilities": {
+    "densities": [
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "desktopWidget",
+    "label": "Dennō Masthead",
+    "icon": "schedule",
+    "desktopWidget": {
+      "bg": "none",
+      "x": 44,
+      "y": 58,
+      "scale": 1,
+      "locked": false
+    }
+  },
+  "dependencies": {
+    "commands": []
+  },
+  "metadata": {
+    "settings": [
+      {
+        "key": "showSeconds",
+        "type": "toggle",
+        "label": "Show seconds",
+        "group": "Dennō",
+        "default": true
+      },
+      {
+        "key": "clock24",
+        "type": "toggle",
+        "label": "24-hour clock",
+        "group": "Dennō",
+        "default": true
+      }
+    ]
+  },
+  "repository": "https://github.com/AverageCodeNerd/denno"
+}

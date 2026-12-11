@@ -1,0 +1,69 @@
+{
+  "id": "denno-deck",
+  "name": "Dennō Deck",
+  "version": "1.0.0",
+  "author": "Eddie (AverageCodeNerd) <102859444+AverageCodeNerd@users.noreply.github.com>",
+  "description": "Now playing as a cassette J-card (title, artist, tape counter, transport keys) over a mixer strip: the output volume as a segmented VU meter you can click, drag or scroll, with mute.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "desktopWidget"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml"
+  },
+  "files": [
+    "assets/preview-widget.png"
+  ],
+  "capabilities": {
+    "densities": [
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "desktopWidget",
+    "label": "Dennō Deck",
+    "icon": "album",
+    "desktopWidget": {
+      "bg": "none",
+      "x": 1450,
+      "y": 70,
+      "scale": 1,
+      "locked": false
+    }
+  },
+  "dependencies": {
+    "commands": [
+      "cava"
+    ]
+  },
+  "metadata": {
+    "settings": [
+      {
+        "key": "showReels",
+        "type": "toggle",
+        "label": "Animate the reels while playing",
+        "group": "Dennō",
+        "default": true
+      },
+      {
+        "key": "maxVolume",
+        "type": "int",
+        "label": "Highest volume (%)",
+        "group": "Dennō",
+        "default": 100,
+        "min": 100,
+        "max": 150
+      },
+      {
+        "key": "showSpectrum",
+        "type": "toggle",
+        "label": "Spectrum analyser while playing (runs cava)",
+        "group": "Dennō",
+        "default": true
+      }
+    ]
+  },
+  "repository": "https://github.com/AverageCodeNerd/denno"
+}

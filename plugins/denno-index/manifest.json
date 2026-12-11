@@ -1,0 +1,56 @@
+{
+  "id": "denno-index",
+  "name": "Dennō Index",
+  "version": "1.0.0",
+  "author": "Eddie (AverageCodeNerd) <102859444+AverageCodeNerd@users.noreply.github.com>",
+  "description": "The magazine's contents page as a launcher: numbered entries that open the terminal, browser, files, search, settings and lock; this month as a small calendar; and the machine's identity.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "desktopWidget"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml"
+  },
+  "files": [
+    "assets/preview-widget.png"
+  ],
+  "capabilities": {
+    "densities": [
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "desktopWidget",
+    "label": "Dennō Index",
+    "icon": "toc",
+    "desktopWidget": {
+      "bg": "none",
+      "x": 1568,
+      "y": 560,
+      "scale": 1,
+      "locked": false
+    }
+  },
+  "dependencies": {
+    "commands": [
+      "kitty",
+      "firefox",
+      "nautilus",
+      "ryoku-shell"
+    ]
+  },
+  "metadata": {
+    "settings": [
+      {
+        "key": "showCalendar",
+        "type": "toggle",
+        "label": "Show this month",
+        "group": "Dennō",
+        "default": true
+      }
+    ]
+  },
+  "repository": "https://github.com/AverageCodeNerd/denno"
+}
